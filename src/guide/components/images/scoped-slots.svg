@@ -52,7 +52,7 @@
     </style>
   </defs>
 
-  <text x="52" y="34" class="label">Parent template (usage)</text>
+  <text x="52" y="34" class="label">Template parent (utilisation)</text>
   <rect x="52" y="52" width="574" height="144" rx="4" stroke="#8E67CD" stroke-width="3" stroke-dasharray="4 4"/>
   <foreignObject x="78" y="68" width="520" height="112">
     <div xmlns="http://www.w3.org/1999/xhtml" class="code">
@@ -63,7 +63,7 @@
     </div>
   </foreignObject>
 
-  <text x="52" y="228" class="label">Child template (slot definition)</text>
+  <text x="52" y="228" class="label">Template enfant (définition du slot)</text>
   <rect x="52" y="246" width="574" height="140" rx="4" stroke="#8E67CD" stroke-width="3" stroke-dasharray="4 4"/>
   <foreignObject x="78" y="260" width="520" height="112">
     <div xmlns="http://www.w3.org/1999/xhtml" class="code">
@@ -77,7 +77,7 @@
   <path d="M244 316H394V102" stroke="#4B7EFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
 
   <circle cx="70" cy="405" r="9" fill="#FF6464"/>
-  <text x="90" y="411" class="legend" fill="#FF6464">scoped slot content</text>
-  <circle cx="405" cy="405" r="9" fill="#4B7EFF"/>
-  <text x="425" y="411" class="legend" fill="#4B7EFF">scoped slot outlet</text>
+  <text x="90" y="411" class="legend" fill="#FF6464">contenu du slot à portée limitée</text>
+  <circle cx="370" cy="405" r="9" fill="#4B7EFF"/>
+  <text x="390" y="411" class="legend" fill="#4B7EFF">emplacement du slot à portée limitée</text>
 </svg>
