@@ -441,7 +441,7 @@ const attrs = useAttrs()
 `<script setup>` peut être utilisée en parallèle du `<script>` normal. Un `<script>` normal peut être nécessaire dans les cas où nous avons besoin de :
 
 - Déclarer des options qui ne peuvent pas être exprimées dans `<script setup>`, par exemple `inheritAttrs` ou des options personnalisées activées par des plugins.
-- Déclarer des exportations nommées.
+- Exporter une valeur nommée, par exemple `export const version = 1`. Les exportations ne portant que sur des types, comme `export interface Props { msg: string }`, sont autorisées dans `<script setup lang="ts">`, car TypeScript les supprime lors de la compilation.
 - Exécuter des effets de bord ou créer des objets qui ne doivent être exécutés qu'une fois.
 
 ```vue
