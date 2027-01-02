@@ -182,7 +182,7 @@ Effectue le rendu de l'entrée en mode streaming en utilisant une simple interfa
       push(chunk) {
         if (chunk === null) {
           // terminé
-          console(`render complete: ${res}`)
+          console.log(`render complete: ${res}`)
         } else {
           res += chunk
         }

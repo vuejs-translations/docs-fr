@@ -34,7 +34,7 @@ Une fonction qui retourne automatiquement l'arbre du DOM virtuel du composant.
 
   ```ts
   interface ComponentOptions {
-    render?(this: ComponentPublicInstance) => VNodeChild
+    render?: (this: ComponentPublicInstance) => VNodeChild
   }
 
   type VNodeChild = VNodeChildAtom | VNodeArrayChildren
