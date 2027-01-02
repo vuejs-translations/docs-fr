@@ -119,8 +119,8 @@ Indique l'emplacement du contenu d'un slot dans les templates.
   ```ts
   interface SlotProps {
     /**
-     * Toutes les props passées à <slot> à passer comme arguments
-     * aux slots scopés
+     * Toutes les props passées à <slot>, qui seront transmises comme arguments
+     * aux slots à portée limitée
      */
     [key: string]: any
     /**

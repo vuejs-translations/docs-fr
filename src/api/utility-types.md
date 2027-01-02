@@ -124,7 +124,7 @@ Utilisé pour augmenter le type de l'instance du composant afin de prendre en ch
   ```
 
   :::tip
-  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des annotations de types](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
+  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des augmentations de type](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
   :::
 
 - **Voir aussi** [Guide - Augmenter les propriétés globales](/guide/typescript/options-api#augmenting-global-properties)
@@ -146,7 +146,7 @@ Utilisé pour augmenter le type des options du composant afin de prendre en char
   ```
 
   :::tip
-  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des annotations de types](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
+  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des augmentations de type](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
   :::
 
 - **Voir aussi** [Guide - Augmenter les options personnalisées](/guide/typescript/options-api#augmenting-custom-options)
@@ -173,7 +173,7 @@ Utilisé pour augmenter les props TSX autorisées afin d'utiliser des props non 
   ```
 
   :::tip
-  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des annotations de types](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
+  Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des augmentations de type](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
   :::
 
 ## CSSProperties {#cssproperties}
@@ -201,7 +201,7 @@ Utilisé pour augmenter les valeurs autorisées dans les liaisons de propriété
   ```
 
 :::tip
-Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des annotations de types](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
+Les augmentations doivent être placées dans un fichier module `.ts` ou `.d.ts`. Consultez le [placement des augmentations de type](/guide/typescript/options-api#type-augmentation-placement) pour plus de détails.
 :::
 
 :::info Voir aussi
